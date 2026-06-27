@@ -1,0 +1,12 @@
+# Caesar Cipher Encryption & Decryption Tool
+# Cyber Security Internship — Task 01
+#
+# No external dependencies required.
+# This project uses Python's standard library only.
+#
+# Python >= 3.6 required
+#
+# Built-in modules used:
+#   - os       (cross-platform screen clearing)
+#   - sys      (clean application exit)
+#   - unittest (unit testing framework)
